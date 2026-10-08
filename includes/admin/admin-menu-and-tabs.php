@@ -49,7 +49,6 @@ class DT_ND_Remote_Menu {
     public function __construct() {
 
         add_action( "admin_menu", array( $this, "register_menu" ) );
-
     } // End __construct()
 
 
@@ -188,7 +187,6 @@ class DT_ND_Remote_Tab_General {
         <!-- End Box -->
         <?php
     }
-
 }
 
 /**

@@ -107,7 +107,6 @@ class DT_ND_Remote {
         require_once( 'includes/header-script.php' );
         require_once( 'includes/shortcode.php' );
         require_once( 'includes/site-profile.php' );
-
     }
 
     /**
@@ -122,7 +121,6 @@ class DT_ND_Remote {
         // Admin and settings variables
         $this->token             = 'dt_nd_remote';
         $this->version             = '1.1';
-
     }
 
     /**
@@ -197,7 +195,6 @@ class DT_ND_Remote {
         if ( !empty( $role ) ) {
             $role->add_cap( 'manage_dt' ); // gives access to dt plugin options
         }
-
     }
 
     /**
