@@ -9,7 +9,7 @@ function dt_nd_movement_logging_shortcode( $params = [] ){
     if ( ! isset( $params['action'] ) ){
         $params['action'] = 'page_view';
     }
-    if ( ! isset( $params['action'] ) ){
+    if ( ! isset( $params['category'] ) ){
         $params['category'] = 'general';
     }
     if ( ! isset( $params['scrolled'] ) ){
