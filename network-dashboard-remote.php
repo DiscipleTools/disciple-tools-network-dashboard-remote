@@ -3,7 +3,7 @@
  *Plugin Name: DEPRECATED - Disciple.Tools - Network Dashboard Remote
  * Plugin URI: https://github.com/DiscipleTools/disciple-tools-network-dashboard-remote
  * Description: DELETE ME - I'm a deprecated plugin
- * Version:  1.1.1
+ * Version:  1.2.0
  * Author URI: https://github.com/DiscipleTools
  * GitHub Plugin URI: https://github.com/DiscipleTools/disciple-tools-network-dashboard-remote
  * Requires at least: 4.7.0
