@@ -1,8 +1,8 @@
 <?php
 /**
- *Plugin Name: Disciple.Tools - Network Dashboard Remote
+ *Plugin Name: DEPRECATED - Disciple.Tools - Network Dashboard Remote
  * Plugin URI: https://github.com/DiscipleTools/disciple-tools-network-dashboard-remote
- * Description: Disciple.Tools - Network Dashboard Remote is an extension for non-disciple.tools wordpress sites for submitting activity to the network dashboard
+ * Description: DELETE ME - I'm a deprecated plugin
  * Version:  1.1.1
  * Author URI: https://github.com/DiscipleTools
  * GitHub Plugin URI: https://github.com/DiscipleTools/disciple-tools-network-dashboard-remote
@@ -37,7 +37,21 @@ function dt_nd_remote() {
     }
     return false;
 }
-add_action( 'after_setup_theme', 'dt_nd_remote' );
+//add_action( 'after_setup_theme', 'dt_nd_remote' );
+
+// Keeps the update checker running so installed sites receive this deprecation release.
+add_action( 'plugins_loaded', function () {
+    if ( is_admin() ){
+        if ( ! class_exists( 'Puc_v4_Factory' ) ) {
+            require( plugin_dir_path( __FILE__ ) . 'includes/admin/plugin-update-checker/plugin-update-checker.php' );
+        }
+        Puc_v4_Factory::buildUpdateChecker(
+            'https://raw.githubusercontent.com/DiscipleTools/disciple-tools-network-dashboard-remote/master/version-control.json',
+            __FILE__,
+            'disciple-tools-network-dashboard-remote'
+        );
+    }
+} );
 
 /**
  * Singleton class for setting up the plugin.

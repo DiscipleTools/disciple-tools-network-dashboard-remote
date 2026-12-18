@@ -16,13 +16,13 @@
   "readme_url": "https://raw.githubusercontent.com/DiscipleTools/disciple-tools-network-dashboard-remote/master/README.md",
   "requires": "4.7",
   "tested": "5.6",
-  "upgrade_notice": "Here's why you should upgrade...",
+  "upgrade_notice": "Discontinued. Sending activity from non-D.T sites to the Network Dashboard is no longer supported. Deactivate and delete this plugin.",
   "banners": {
     "low": "https://raw.githubusercontent.com/DiscipleTools/disciple-tools-version-control/master/images/dt-placeholder-772x250.jpg",
     "high": "https://raw.githubusercontent.com/DiscipleTools/disciple-tools-version-control/master/images/dt-placeholder-1544x500.jpg"
   },
   "sections": {
-    "description": "Disciple.Tools - Network Dashboard Remote",
+    "description": "Discontinued. Sending activity from non-D.T sites to the Network Dashboard is no longer supported. Deactivate and delete this plugin.",
     "installation": "(Required) You must have Disciple.Tools Theme installed before using this plugin. Once Disciple.Tools is installed, you can use the normal Plugin system to install the plugin.",
     "changelog": ""
   }

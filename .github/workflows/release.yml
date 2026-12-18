@@ -1,0 +1,28 @@
+name: Release
+
+on:
+  push:
+    tags:
+    - '*.*'
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+    - uses: actions/checkout@v6
+
+    # Build the plugin zip and publish it as the asset of a GitHub release for the pushed tag
+    - name: Build project
+      run: |
+        mkdir disciple-tools-network-dashboard-remote
+        cp -r network-dashboard-remote.php includes languages spinner.svg version-control.json LICENSE SECURITY.md disciple-tools-network-dashboard-remote/
+        zip -r disciple-tools-network-dashboard-remote.zip disciple-tools-network-dashboard-remote
+    - name: Create Release
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: gh release create "$GITHUB_REF_NAME" disciple-tools-network-dashboard-remote.zip --title "Release $GITHUB_REF_NAME" --notes ""
