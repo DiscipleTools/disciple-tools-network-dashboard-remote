@@ -93,10 +93,10 @@ class Network_Dashboard_Remote_Log {
             } else {
 //                dt_write_log($response);
 //                dt_write_log($site_vars);
-                $reply[] = $response;
+                $reply[] = false;
             }
         }
-        return $reply;
+        return [ 'success' => ! in_array( false, $reply, true ) ];
     }
 
     /**
