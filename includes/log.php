@@ -1,5 +1,22 @@
 <?php
 
+if ( ! function_exists( 'dt_write_log' ) ) {
+    /**
+     * Writes a string, array or object to the debug log when WP_DEBUG is on.
+     *
+     * @param $log
+     */
+    function dt_write_log( $log ) {
+        if ( true === WP_DEBUG ) {
+            if ( is_array( $log ) || is_object( $log ) ) {
+                error_log( print_r( $log, true ) );
+            } else {
+                error_log( $log );
+            }
+        }
+    }
+}
+
 class Network_Dashboard_Remote_Log {
     const MAX_VALUE_LENGTH = 1000;
     const MAX_PAYLOAD_KEYS = 20;

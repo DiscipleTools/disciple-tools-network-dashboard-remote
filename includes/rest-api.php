@@ -78,7 +78,7 @@ class DT_ND_Remote_Endpoints
 
         // required token parameter challenge
         if ( ! isset( $params['transfer_token'] ) ) {
-            return new WP_Error( __METHOD__, 'Missing parameters.' );
+            return new WP_Error( __METHOD__, 'Missing parameters.', [ 'status' => 400 ] );
         }
 
         $valid_token = Site_Link_System::verify_transfer_token( $params['transfer_token'] );
@@ -86,7 +86,7 @@ class DT_ND_Remote_Endpoints
         // required valid token challenge
         if ( ! $valid_token ) {
             dt_write_log( $valid_token );
-            return new WP_Error( __METHOD__, 'Invalid transfer token' );
+            return new WP_Error( __METHOD__, 'Invalid transfer token', [ 'status' => 401 ] );
         }
 
         // Add post id for site to site link
