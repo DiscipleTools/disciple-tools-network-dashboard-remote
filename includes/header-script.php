@@ -17,9 +17,6 @@ function dt_nd_logging_script(){
                     xhr.setRequestHeader('X-WP-Nonce', '<?php echo esc_attr( wp_create_nonce( 'wp_rest' ) ) ?>' );
                 },
             })
-                .done(function(response){
-                    console.log(response)
-                })
         }
     </script>
     <?php
